@@ -70,11 +70,7 @@
         align-items: flex-end;
         color: #fff7ee;
         overflow: hidden;
-        background: #d9c3a5 url("images/img-001.jpg") center / cover no-repeat;
-      }
-      .hero img.bg {
-        position: absolute; inset: 0;
-        object-fit: cover;
+        background: #d9c3a5;
       }
       .hero::after {
         content: "";
@@ -134,11 +130,6 @@
       }
       .hero-meta span { display: inline-flex; align-items: center; gap: 7px; }
       .hero-meta svg { width: 17px; height: 17px; flex: none; }
-      .hero .illus-tag {
-        position: absolute; right: 14px; bottom: 10px; z-index: 2;
-        font-size: .72rem; letter-spacing: .02em;
-        color: rgba(255, 238, 218, .8);
-      }
 
       /* ---------- Sections ---------- */
       section { padding: 72px 0; }
@@ -729,8 +720,6 @@
 
     <!-- ============ HERO ============ -->
     <header class="hero">
-      <img class="bg" src="images/img-001.jpg" alt="Chaises marocaines rondes tressées — blanche, beige et verte — dans une cour de riad à Marrakech" fetchpriority="high" />
-      <span class="illus-tag">Photo d'illustration</span>
       <div class="hero-inner wrap">
         <p class="atelier-ar ar" lang="ar" dir="rtl">ورشة الإتقان · مراكش</p>
         <h1>Artisanat Beldi, meuble marocain fait main à Marrakech</h1>
