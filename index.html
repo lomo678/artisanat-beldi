@@ -67,7 +67,7 @@
         position: relative;
         min-height: 92svh;
         display: flex;
-        align-items: flex-end;
+        align-items: center;
         color: #fff7ee;
         overflow: hidden;
         background: #d9c3a5;
@@ -80,8 +80,35 @@
       .hero-inner {
         position: relative; z-index: 1;
         width: 100%;
-        padding-top: 90px;
+        text-align: center;
+        padding-top: 64px;
         padding-bottom: 56px;
+      }
+      .hero-logo {
+        width: clamp(170px, 30vw, 210px);
+        height: auto;
+        margin: 0 auto 20px;
+        border-radius: 14px;
+        border: 1px solid rgba(212, 175, 55, .55);
+        box-shadow: 0 12px 32px rgba(38, 17, 6, .45);
+      }
+      .hero-welcome {
+        font-family: "Cormorant Garamond", Georgia, serif;
+        font-size: clamp(2.1rem, 6.5vw, 3.6rem);
+        font-weight: 700;
+        line-height: 1.1;
+        color: #eecf87;
+        letter-spacing: .02em;
+        text-shadow: 0 2px 16px rgba(20, 8, 0, .55);
+        margin: 0 0 14px;
+      }
+      .hero-welcome::after {
+        content: "";
+        display: block;
+        width: 110px; height: 3px;
+        margin: 16px auto 0;
+        border-radius: 2px;
+        background: linear-gradient(90deg, transparent, #d4af37, transparent);
       }
       .hero .atelier-ar {
         font-size: clamp(1.3rem, 3.4vw, 1.8rem);
@@ -96,7 +123,7 @@
       .hero .tagline {
         font-size: clamp(1.08rem, 2.6vw, 1.35rem);
         max-width: 620px;
-        margin: 14px 0 4px;
+        margin: 14px auto 4px;
         color: #ffe9d2;
       }
       .hero .slogan-ar {
@@ -104,7 +131,7 @@
         color: #f4c98d;
         margin: 10px 0 26px;
       }
-      .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+      .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
       .btn {
         display: inline-flex; align-items: center; gap: 10px;
         min-height: 52px;
@@ -124,6 +151,7 @@
       .btn svg { width: 22px; height: 22px; flex: none; }
       .hero-meta {
         display: flex; flex-wrap: wrap; gap: 8px 22px;
+        justify-content: center;
         margin-top: 30px;
         font-size: .95rem;
         color: #ffd9b8;
@@ -721,6 +749,8 @@
     <!-- ============ HERO ============ -->
     <header class="hero">
       <div class="hero-inner wrap">
+        <img class="hero-logo" src="images/logo-artisanat-beldi.webp" alt="Logo Artisanat Beldi — Atelier Al-Itqan, Marrakech" width="1920" height="1280" fetchpriority="high">
+        <p class="hero-welcome">Bienvenue chez Artisanat Beldi — Le fait main de Marrakech, jusque dans votre salon</p>
         <p class="atelier-ar ar" lang="ar" dir="rtl">ورشة الإتقان · مراكش</p>
         <h1>Artisanat Beldi, meuble marocain fait main à Marrakech</h1>
         <p class="tagline">Mobilier marocain <strong>fait main à Marrakech</strong>, par l'artisan <strong>Aziz</strong> — bois, fer et tressage. Chaque pièce est unique, fabriquée une à une à l'atelier.</p>
